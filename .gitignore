@@ -1,0 +1,23 @@
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Mac File
+.DS_Store
+
+# Log Files
+*.log
+
+# Node Modules
+node_modules/
+
+# Environment File
+.env
+.vscode/	VS Code settings
+.idea/	PyCharm settings
+node_modules/	huge dependency folder
+.env
+.vscode/
+.idea/

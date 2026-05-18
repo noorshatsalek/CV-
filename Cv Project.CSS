@@ -1,0 +1,120 @@
+*{
+Margin:0;
+Padding:0;
+}
+Body{
+Background:Gray;
+}
+.Container{
+max-width:1000px;
+Background-color:Lightblue;
+Margin:0 Auto;
+Padding:20px;
+}
+header{
+}
+.Profile-pic{
+Height:100px;
+Width:120px;
+Border:3px solid lightblue;
+border-radius:50%;
+Float:Left;}
+.Header-bio{
+Float:Left;
+Padding:30px;
+}
+h1,h2,h3,h4,h5,h6{
+Color:Blue;
+}
+.Header-Contact{
+Float:right;
+Padding:30px;
+}
+.Header-Contact a{
+text-decoration:none;
+Color:Blue;
+font-weight:bold;
+}
+.Header-Contact a:hover{
+text-decoration:underline;
+color:red;
+}
+.div-clear{
+Clear:both;
+}
+hr{
+border:solid black 2px;
+width:100%;
+margin:20px auto;
+border-bottom:none;
+}
+#Personal-section{
+}
+.Content{
+}
+.left-div{
+Width:30%;
+float:left;
+}
+.Right-div{
+Width:70%;
+float:left;
+}
+.div-clear{
+Clear:both;
+}
+hr{
+border:solid black 2px;
+width:100%;
+margin:20px auto;
+border-bottom:none;
+}
+.div-clear{
+Clear:both;
+}
+hr{
+border:solid black 2px;
+width:100%;
+margin:20px auto;
+border-bottom:none;
+}
+ol,li,p{
+Color:blue;
+}
+ol,li,p{
+Color:blue;
+}
+.EDU-left{
+float:left;
+width:45%;
+}
+.EDU-right{
+float:right;
+width:45%;
+}
+
+.div-clear{
+Clear:both;
+}
+hr{
+border:solid black 2px;
+width:100%;
+margin:20px auto;
+border-bottom:none;
+}
+.Botton-container{
+background-Color:black;
+text-align:center;
+padding:10px;
+
+}
+.Botton-container a{
+color:white;
+text-decoration:none;
+margin:20px;
+}
+.Botton-container p{
+color:white;
+margin-top:20px;
+}
+
